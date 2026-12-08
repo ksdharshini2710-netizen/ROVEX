@@ -4,9 +4,9 @@
 
 ## 🚀 About the Project
 
-ROVEX is a Flutter-based mobile application developed to control an articulated robotic arm wirelessly. It provides an interactive user interface for controlling robotic movements, monitoring the arm and operating the gripper.
+ROVEX is a mobile application developed using Flutter to provide an interactive interface for controlling an articulated robotic arm. The application is designed to support wireless communication and robotic movement control through a user-friendly mobile interface.
 
-## 📱 Application Screenshots
+## 📱 Application Preview
 
 ### 🏠 Home Screen
 
@@ -24,8 +24,8 @@ ROVEX is a Flutter-based mobile application developed to control an articulated 
 
 - Wi-Fi Connectivity
 - Interactive Joystick Control
-- Live Robotic Arm Visualization
-- Base, Shoulder, Elbow and Wrist Control
+- Robotic Arm Visualization
+- Base, Shoulder, Elbow and Wrist Controls
 - Adjustable Motor Speed
 - Gripper Open and Close Control
 - Emergency Stop
@@ -47,9 +47,26 @@ ROVEX is a Flutter-based mobile application developed to control an articulated 
 - Robotic Arm Structure
 - Gripper Mechanism
 
+## 🎥 Development & Testing
+
+### Servo Motor Sample Demonstration
+
+A preliminary demonstration of individual servo motor movement during the hardware testing stage.
+
+**Note:** This is a standalone servo motor sample demonstration, not the complete ROVEX robotic arm operation.
+
+[▶ Watch Servo Motor Demonstration](./WhatsApp%20Video%202026-12-08%20at%203.03.44%20PM.mp4)
+
 ## 🎯 Project Objective
 
-To develop a smart and user-friendly mobile application that enables wireless robotic arm operation with interactive controls and efficient movement management.
+To develop a smart and user-friendly mobile application for wireless robotic arm control with interactive movement controls and efficient operation.
+
+## 📲 Application Installation
+
+1. Download the Android APK from the Releases section.
+2. Install the application on your Android device.
+3. Open the ROVEX application.
+4. Connect to the robotic hardware when available.
 
 ## 👩‍💻 Developer
 
@@ -57,9 +74,15 @@ To develop a smart and user-friendly mobile application that enables wireless ro
 
 Sri Sairam Engineering College
 
-## 📌 Project Name
+## 📌 Project Information
 
-**ROVEX – Intelligent Robotic Control System**
+**Project Name:** ROVEX
+
+**Category:** Robotics & Mobile Application Development
+
+**Platform:** Android
+
+**Application Framework:** Flutter
 
 ---
 
