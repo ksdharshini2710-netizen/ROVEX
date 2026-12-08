@@ -1,17 +1,59 @@
-# flutter_application_2
+ROVEX – Intelligent Robotic Control System
 
-A new Flutter project.
+A Smart Wi-Fi Based Articulated Robotic Arm Control Application
 
-## Getting Started
+🚀 About the Project
 
-This project is a starting point for a Flutter application.
+ROVEX is a mobile application designed to control an articulated robotic arm wirelessly. It provides an interactive interface for controlling robotic joints, monitoring movements and operating the gripper.
 
-A few resources to get you started if this is your first Flutter project:
+📱 Application Screenshots
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+Home Screen
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+"ROVEX Home" (home.jpg)
+
+Joystick Control Panel
+
+"ROVEX Control" (joystick.jpg)
+
+✨ Key Features
+
+- Wi-Fi Connectivity
+- Interactive Joystick Control
+- Live Kinematic Arm Visualization
+- Base and Shoulder Control
+- Elbow and Wrist Control
+- Adjustable Motor Speed
+- Gripper Open and Close
+- Emergency Stop
+- Reset Function
+- Connection Status Monitoring
+
+🛠️ Technologies Used
+
+- Flutter
+- Dart
+- ESP32
+- Wi-Fi Communication
+- Servo Motors
+
+⚙️ Hardware Components
+
+- ESP32 Microcontroller
+- Servo Motors
+- Robotic Arm Structure
+- Gripper Mechanism
+
+🎯 Project Objective
+
+To develop a smart and user-friendly mobile application for wireless robotic arm operation with precise movement control and an interactive interface.
+
+👩‍💻 Developer
+
+Dharshini K S
+
+Sri Sairam Engineering College
+
+📌 Project
+
+ROVEX – Intelligent Robotic Control System
