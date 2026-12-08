@@ -10,7 +10,7 @@ ROVEX is a mobile application designed to control an articulated robotic arm wir
 
 Home Screen
 
-"ROVEX Home" (Screenshot 2026-12-08 143229.png)
+Screenshot 2026-12-08 143229.png
 
 Joystick Control Panel
 
