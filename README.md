@@ -1,35 +1,38 @@
-ROVEX – Intelligent Robotic Control System
+# 🤖 ROVEX – Intelligent Robotic Control System
 
-A Smart Wi-Fi Based Articulated Robotic Arm Control Application
+### Smart Wireless Robotic Arm Control Application
 
-🚀 About the Project
+## 🚀 About the Project
 
-ROVEX is a mobile application designed to control an articulated robotic arm wirelessly. It provides an interactive interface for controlling robotic joints, monitoring movements and operating the gripper.
+ROVEX is a Flutter-based mobile application developed to control an articulated robotic arm wirelessly. It provides an interactive user interface for controlling robotic movements, monitoring the arm and operating the gripper.
 
-📱 Application Screenshots
+## 📱 Application Screenshots
 
-Home Screen
+### 🏠 Home Screen
 
-![ROVEX Home](./Screenshot 2026-12-08 143229.png)
+![ROVEX Home Screen](./Screenshot%202026-12-08%20143229.png)
 
-Joystick Control Panel
+### 🎮 Joystick Control Panel
 
-"ROVEX Control" (joystick.jpg)
+![ROVEX Joystick Control](./Screenshot%202026-12-08%20143257.png)
 
-✨ Key Features
+### 📲 Application Icon
+
+![ROVEX App Icon](./Screenshot%202026-12-08%20143352.png)
+
+## ✨ Key Features
 
 - Wi-Fi Connectivity
 - Interactive Joystick Control
-- Live Kinematic Arm Visualization
-- Base and Shoulder Control
-- Elbow and Wrist Control
+- Live Robotic Arm Visualization
+- Base, Shoulder, Elbow and Wrist Control
 - Adjustable Motor Speed
-- Gripper Open and Close
+- Gripper Open and Close Control
 - Emergency Stop
 - Reset Function
 - Connection Status Monitoring
 
-🛠️ Technologies Used
+## 🛠️ Technologies Used
 
 - Flutter
 - Dart
@@ -37,23 +40,27 @@ Joystick Control Panel
 - Wi-Fi Communication
 - Servo Motors
 
-⚙️ Hardware Components
+## ⚙️ Hardware Components
 
 - ESP32 Microcontroller
 - Servo Motors
 - Robotic Arm Structure
 - Gripper Mechanism
 
-🎯 Project Objective
+## 🎯 Project Objective
 
-To develop a smart and user-friendly mobile application for wireless robotic arm operation with precise movement control and an interactive interface.
+To develop a smart and user-friendly mobile application that enables wireless robotic arm operation with interactive controls and efficient movement management.
 
-👩‍💻 Developer
+## 👩‍💻 Developer
 
-Dharshini K S
+**Dharshini K S**
 
 Sri Sairam Engineering College
 
-📌 Project
+## 📌 Project Name
 
-ROVEX – Intelligent Robotic Control System
+**ROVEX – Intelligent Robotic Control System**
+
+---
+
+*Developed as a Robotics and Mobile Application Development Project.*
